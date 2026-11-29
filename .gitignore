@@ -19,3 +19,8 @@ yarn-error.log
 /.idea
 /.vscode
 /.zed
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
